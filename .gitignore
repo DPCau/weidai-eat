@@ -1,0 +1,40 @@
+# 编译输出
+*.class
+*.jar
+*.war
+*.ear
+
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+
+# 日志文件
+*.log
+hs_err_pid*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# 构建目录
+target/
+build/
+dist/
+
+# 本地配置文件
+*.iml
+*.ipr
+*.iws
+
+# 排除打包文件但保留资源
+!img/*
+!audio/*
+
+# 保留requirements.txt
+!requirements.txt
